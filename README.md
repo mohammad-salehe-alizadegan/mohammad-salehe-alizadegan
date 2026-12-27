@@ -25,18 +25,27 @@
 
 ## GitLab activity
 
-Most of my day-to-day work happens on our private company GitLab, which GitHub cannot count towards the contribution graph. The heatmap and numbers below come from that account.
+Most of my day-to-day work happens on our private company GitLab, which GitHub cannot count towards the contribution graph. The heatmaps and numbers below come from that account.
 
-<img alt="GitLab contribution heatmap for the last 12 months" src="assets/gitlab-activity.svg" />
+<!-- GITLAB-CHART:START -->
+<img alt="GitLab contribution heatmap for 2024" src="assets/gitlab-activity-2024.svg" />
+<img alt="GitLab contribution heatmap for 2025" src="assets/gitlab-activity-2025.svg" />
+<img alt="GitLab contribution heatmap for 2026" src="assets/gitlab-activity-2026.svg" />
+<!-- GITLAB-CHART:END -->
 
 <!-- GITLAB-STATS:START -->
-**4,399 contribution events · 215 active days · last 12 months**
+**Five years on GitLab · 2,016 merge requests authored · 1,818 merged**
 
-| Merge requests | Reviews & approvals | Commits pushed | Projects |
-| ---: | ---: | ---: | ---: |
-| 817 | 294 | 9,494 | 16 |
+| Year | Merge requests | Merged | Contribution events | Active days |
+| ---: | ---: | ---: | ---: | ---: |
+| 2022 | 281 | 238 | — | — |
+| 2023 | 274 | 230 | — | — |
+| 2024 | 347 | 319 | 1,610 | 202 |
+| 2025 | 300 | 273 | 1,314 | 177 |
+| 2026 | 814 | 758 | 4,386 | 213 |
+| **Total** | **2,016** | **1,818** | **7,310** | **592** |
 
-<sub>Updated 2026-12-27.</sub>
+<sub>Merge request history covers every year; this GitLab instance keeps three years of activity-feed events, so contribution counts start in 2024. Updated 2026-12-27.</sub>
 <!-- GITLAB-STATS:END -->
 
 ## Projects
