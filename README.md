@@ -36,7 +36,7 @@ Most of my day-to-day work happens on our private company GitLab, which GitHub c
 | ---: | ---: | ---: | ---: |
 | 817 | 294 | 9,494 | 16 |
 
-<sub>Updated 2026-12-27 from `gitlab.birad.ir`. Regenerate with `scripts/update-gitlab-activity.sh`.</sub>
+<sub>Updated 2026-12-27.</sub>
 <!-- GITLAB-STATS:END -->
 
 ## Projects
