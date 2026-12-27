@@ -40,6 +40,22 @@ Most of my day-to-day work happens on my team's self-hosted GitLab, which GitHub
 <sub>Updated 2026-12-27 from `gitlab.birad.ir`. Regenerate with `scripts/update-gitlab-activity.sh`.</sub>
 <!-- GITLAB-STATS:END -->
 
+## Projects
+
+Five years of products across travel booking, furniture retail, HR, healthcare and logistics. The code lives on our private company GitLab, so this list is by name.
+
+| Project | What it is |
+| --- | --- |
+| **xSERV** | Multi-tenant trip-package booking platform for customers and admins, integrating Traso and GIATA. |
+| **Medina** | Travel booking service that routes Traso and GIATA requests. |
+| **SkiPlanner** | Multi-tenant lesson booking: calendars, packages, credits and invoices. |
+| **UrbanSofa** | B2B ordering portal for furniture retailers — dealer quoting and ordering, back office, and Exact Online ERP sync (Symfony + Angular). |
+| **Armaiti** | Gamified recognition platform where employees send appreciations, earn coins, move up a Level-Up ladder and spend coins in a company market. Earlier named **Arash**, then **MyCo**. |
+| **Seadeh** | Logistics and supply-chain platform: catalog, inventory, orders, trips, handover and finance. |
+| **CVInspe** | Career-coaching product with a coach/admin app and a candidate app. |
+| **Complizy** | KYC platform, plus a Magento plugin for the merchant side. |
+| **Wira** | White-label platform for therapy and counselling clinics, built for the Chamaan clinic. |
+
 ## Selected work
 
 | Project | What it does |
