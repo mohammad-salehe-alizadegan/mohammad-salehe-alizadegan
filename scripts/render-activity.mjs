@@ -109,20 +109,34 @@ const totals = tableYears.reduce(
   { requests: 0, merged: 0, events: 0, days: 0 },
 );
 
-const rows = tableYears.map(
-  (row) =>
-    `| ${row.year} | ${number(row.requests)} | ${number(row.merged)} | ${row.events === null ? '—' : number(row.events)} | ${row.days === null ? '—' : number(row.days)} |`,
-);
+const commitProducts = stats.commitsByProduct ?? [];
+const commitYears = [...new Set(commitProducts.flatMap((product) => Object.keys(product.years)))].map(Number).sort((a, b) => a - b);
+const commitsFor = (product, year) => product.years[String(year)] ?? 0;
+const commitsForYear = (year) => commitProducts.reduce((sum, product) => sum + commitsFor(product, year), 0);
+const commitsTotal = commitProducts.reduce((sum, product) => sum + product.total, 0);
 
 const block = [
-  `**Five years on GitLab · ${number(totals.requests)} merge requests authored · ${number(totals.merged)} merged**`,
+  `**Five years on GitLab · ${number(totals.requests)} merge requests authored · ${number(totals.merged)} merged · ${number(commitsTotal)} commits**`,
   '',
-  '| Year | Merge requests | Merged | Contribution events | Active days |',
-  '| ---: | ---: | ---: | ---: | ---: |',
-  ...rows,
-  `| **Total** | **${number(totals.requests)}** | **${number(totals.merged)}** | **${number(totals.events)}** | **${number(totals.days)}** |`,
+  '| Year | Merge requests | Merged | Commits | Contribution events | Active days |',
+  '| ---: | ---: | ---: | ---: | ---: | ---: |',
+  ...tableYears.map(
+    (row) =>
+      `| ${row.year} | ${number(row.requests)} | ${number(row.merged)} | ${number(commitsForYear(row.year))} | ${row.events === null ? '—' : number(row.events)} | ${row.days === null ? '—' : number(row.days)} |`,
+  ),
+  `| **Total** | **${number(totals.requests)}** | **${number(totals.merged)}** | **${number(commitsTotal)}** | **${number(totals.events)}** | **${number(totals.days)}** |`,
   '',
-  `<sub>Merge request history covers every year; this GitLab instance keeps three years of activity-feed events, so contribution counts start in ${chartYears[0]}. Updated ${stats.latest.slice(0, 10)}.</sub>`,
+  '**Commits by project**',
+  '',
+  `| Project | ${commitYears.join(' | ')} | Total |`,
+  `| --- | ${commitYears.map(() => '---:').join(' | ')} | ---: |`,
+  ...commitProducts.map(
+    (product) =>
+      `| ${product.product} | ${commitYears.map((year) => number(commitsFor(product, year))).join(' | ')} | ${number(product.total)} |`,
+  ),
+  `| **Total** | ${commitYears.map((year) => `**${number(commitsForYear(year))}**`).join(' | ')} | **${number(commitsTotal)}** |`,
+  '',
+  `<sub>Merge requests and commits cover every year; this GitLab instance keeps three years of activity-feed events, so contribution counts start in ${chartYears[0]}. Updated ${stats.latest.slice(0, 10)}.</sub>`,
 ].join('\n');
 
 const chartBlock = chartYears

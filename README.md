@@ -34,18 +34,33 @@ Most of my day-to-day work happens on our private company GitLab, which GitHub c
 <!-- GITLAB-CHART:END -->
 
 <!-- GITLAB-STATS:START -->
-**Five years on GitLab · 2,016 merge requests authored · 1,818 merged**
+**Five years on GitLab · 2,016 merge requests authored · 1,818 merged · 3,572 commits**
 
-| Year | Merge requests | Merged | Contribution events | Active days |
-| ---: | ---: | ---: | ---: | ---: |
-| 2022 | 281 | 238 | — | — |
-| 2023 | 274 | 230 | — | — |
-| 2024 | 347 | 319 | 1,610 | 202 |
-| 2025 | 300 | 273 | 1,314 | 177 |
-| 2026 | 814 | 758 | 4,386 | 213 |
-| **Total** | **2,016** | **1,818** | **7,310** | **592** |
+| Year | Merge requests | Merged | Commits | Contribution events | Active days |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 2022 | 281 | 238 | 508 | — | — |
+| 2023 | 274 | 230 | 206 | — | — |
+| 2024 | 347 | 319 | 297 | 1,610 | 202 |
+| 2025 | 300 | 273 | 393 | 1,314 | 177 |
+| 2026 | 814 | 758 | 2,168 | 4,386 | 213 |
+| **Total** | **2,016** | **1,818** | **3,572** | **7,310** | **592** |
 
-<sub>Merge request history covers every year; this GitLab instance keeps three years of activity-feed events, so contribution counts start in 2024. Updated 2026-12-27.</sub>
+**Commits by project**
+
+| Project | 2022 | 2023 | 2024 | 2025 | 2026 | Total |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Armaiti | 0 | 0 | 0 | 269 | 1,334 | 1,603 |
+| UrbanSofa | 0 | 9 | 60 | 52 | 561 | 682 |
+| SkiPlanner | 8 | 197 | 237 | 72 | 0 | 514 |
+| Medina | 408 | 0 | 0 | 0 | 0 | 408 |
+| Seadeh | 0 | 0 | 0 | 0 | 240 | 240 |
+| xSERV | 92 | 0 | 0 | 0 | 0 | 92 |
+| Wira | 0 | 0 | 0 | 0 | 29 | 29 |
+| CVInspe | 0 | 0 | 0 | 0 | 4 | 4 |
+| Complizy | 0 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **508** | **206** | **297** | **393** | **2,168** | **3,572** |
+
+<sub>Merge requests and commits cover every year; this GitLab instance keeps three years of activity-feed events, so contribution counts start in 2024. Updated 2026-12-27.</sub>
 <!-- GITLAB-STATS:END -->
 
 ## Projects

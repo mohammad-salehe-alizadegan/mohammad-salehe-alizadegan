@@ -1,7 +1,8 @@
 {
   "host": "gitlab.birad.ir",
   "user": "mohammad.sa",
-  "generatedAt": "2026-12-27T14:15:14Z",
+  "author": "mohammad.sa@bugloos.com",
+  "generatedAt": "2026-12-27T14:28:30Z",
   "earliest": "2023-12-26T12:50:29.622Z",
   "latest": "2026-12-27T13:49:17.032Z",
   "total": 7323,
@@ -607,33 +608,25 @@
       "year": 2023,
       "events": 13,
       "activeDays": 3,
-      "projects": 1,
-      "commits": 7,
-      "reviews": 3
+      "projects": 1
     },
     {
       "year": 2024,
       "events": 1610,
       "activeDays": 202,
-      "projects": 7,
-      "commits": 11896,
-      "reviews": 87
+      "projects": 7
     },
     {
       "year": 2025,
       "events": 1314,
       "activeDays": 177,
-      "projects": 7,
-      "commits": 4073,
-      "reviews": 101
+      "projects": 7
     },
     {
       "year": 2026,
       "events": 4386,
       "activeDays": 213,
-      "projects": 16,
-      "commits": 9484,
-      "reviews": 293
+      "projects": 16
     }
   ],
   "mergeRequests": {
@@ -667,6 +660,107 @@
       }
     ]
   },
+  "commitsByProduct": [
+    {
+      "product": "Armaiti",
+      "repos": 5,
+      "years": {
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 269,
+        "2026": 1334
+      },
+      "total": 1603
+    },
+    {
+      "product": "UrbanSofa",
+      "repos": 5,
+      "years": {
+        "2022": 0,
+        "2023": 9,
+        "2024": 60,
+        "2025": 52,
+        "2026": 561
+      },
+      "total": 682
+    },
+    {
+      "product": "SkiPlanner",
+      "repos": 5,
+      "years": {
+        "2022": 8,
+        "2023": 197,
+        "2024": 237,
+        "2025": 72,
+        "2026": 0
+      },
+      "total": 514
+    },
+    {
+      "product": "Medina",
+      "repos": 5,
+      "years": {
+        "2022": 408,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      },
+      "total": 408
+    },
+    {
+      "product": "Seadeh",
+      "repos": 1,
+      "years": {
+        "2026": 240
+      },
+      "total": 240
+    },
+    {
+      "product": "xSERV",
+      "repos": 5,
+      "years": {
+        "2022": 92,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      },
+      "total": 92
+    },
+    {
+      "product": "Wira",
+      "repos": 2,
+      "years": {
+        "2025": 0,
+        "2026": 29
+      },
+      "total": 29
+    },
+    {
+      "product": "CVInspe",
+      "repos": 5,
+      "years": {
+        "2022": 0,
+        "2023": 0,
+        "2024": 0,
+        "2025": 0,
+        "2026": 4
+      },
+      "total": 4
+    },
+    {
+      "product": "Complizy",
+      "repos": 3,
+      "years": {
+        "2024": 0,
+        "2025": 0,
+        "2026": 0
+      },
+      "total": 0
+    }
+  ],
   "chartYears": [
     2024,
     2025,
