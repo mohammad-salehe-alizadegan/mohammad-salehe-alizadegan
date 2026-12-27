@@ -87,7 +87,7 @@ const block = [
   '| ---: | ---: | ---: | ---: |',
   `| ${number(stats.mergeRequests.authored)} | ${number(stats.reviews)} | ${number(stats.commits)} | ${number(stats.projects)} |`,
   '',
-  `<sub>Updated ${stats.latest.slice(0, 10)} from \`${stats.host}\`. Regenerate with \`scripts/update-gitlab-activity.sh\`.</sub>`,
+  `<sub>Updated ${stats.latest.slice(0, 10)}.</sub>`,
 ].join('\n');
 
 const readmePath = join(root, 'README.md');

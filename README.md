@@ -8,7 +8,6 @@
   "company":    "Bugloos",
   "stack":      ["PHP", "Laravel", "Vue.js", "MySQL / MariaDB", "Redis", "Docker", "Linux"],
   "focus":      ["REST APIs", "webhooks & integrations", "queues & background workers", "multi-tenant applications"],
-  "building":   ["Abrport", "Auto agent"],
   "principle":  "Readable code, and failures that are easy to diagnose."
 }
 ```
@@ -26,7 +25,7 @@
 
 ## GitLab activity
 
-Most of my day-to-day work happens on my team's self-hosted GitLab, which GitHub cannot count towards the contribution graph. The heatmap and numbers below come from that account, generated with [`glab`](https://gitlab.com/gitlab-org/cli).
+Most of my day-to-day work happens on our private company GitLab, which GitHub cannot count towards the contribution graph. The heatmap and numbers below come from that account.
 
 <img alt="GitLab contribution heatmap for the last 12 months" src="assets/gitlab-activity.svg" />
 
@@ -56,10 +55,6 @@ Five years of products across travel booking, furniture retail, HR, healthcare a
 | **Complizy** | KYC platform, plus a Magento plugin for the merchant side. |
 | **Wira** | White-label platform for therapy and counselling clinics, built for the Chamaan clinic. |
 
-## Selected work
+## Public code
 
-| Project | What it does |
-| --- | --- |
-| [Auto agent](https://apps.abrport.com/insta-bot/) | Instagram automation for businesses: keyword replies, lead collection, and page analytics. |
-| [Abrport](https://abrport.com/) | Platform that hosts the products I build, including Auto agent. |
-| [Clean Code Samples](https://github.com/mohammad-salehe-alizadegan/clean-code-samples) | A public collection of clean code examples across programming languages. |
+[Clean Code Samples](https://github.com/mohammad-salehe-alizadegan/clean-code-samples) — a collection of clean code examples across programming languages.
